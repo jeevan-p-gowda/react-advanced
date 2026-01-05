@@ -1,5 +1,5 @@
-export default function Heading() {
+export default function Heading(props) {
     return (
-      <h1>This is an heading</h1>
+      <h1>Hi, {props.name}</h1>
     )
   }
